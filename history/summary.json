@@ -12,9 +12,9 @@
     "uptimeYear": "99.27%",
     "time": 1169,
     "timeDay": 1941,
-    "timeWeek": 1438,
-    "timeMonth": 1457,
-    "timeYear": 1213,
+    "timeWeek": 1460,
+    "timeMonth": 1430,
+    "timeYear": 1212,
     "dailyMinutesDown": {
       "2025-12-19": 6,
       "2025-12-22": 99,
@@ -40,8 +40,8 @@
     "uptimeYear": "99.94%",
     "time": 685,
     "timeDay": 655,
-    "timeWeek": 694,
-    "timeMonth": 680,
+    "timeWeek": 672,
+    "timeMonth": 674,
     "timeYear": 693,
     "dailyMinutesDown": {
       "2026-06-03": 291,
@@ -53,23 +53,24 @@
     "url": "https://api.nucleoid.xyz/stats/stats",
     "icon": "https://icons.duckduckgo.com/ip3/api.nucleoid.xyz.ico",
     "slug": "nucleoid-api",
-    "status": "down",
-    "uptime": "99.63%",
-    "uptimeDay": "94.56%",
-    "uptimeWeek": "99.22%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "99.64%",
+    "status": "up",
+    "uptime": "99.59%",
+    "uptimeDay": "31.84%",
+    "uptimeWeek": "90.26%",
+    "uptimeMonth": "97.76%",
+    "uptimeYear": "99.47%",
     "time": 477,
-    "timeDay": 412,
-    "timeWeek": 445,
-    "timeMonth": 436,
+    "timeDay": 433,
+    "timeWeek": 434,
+    "timeMonth": 435,
     "timeYear": 486,
     "dailyMinutesDown": {
       "2026-06-03": 286,
       "2026-08-21": 1230,
       "2026-08-20": 193,
       "2026-08-22": 82,
-      "2026-12-02": 78
+      "2026-12-03": 622,
+      "2026-12-02": 359
     }
   },
   {
@@ -78,18 +79,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.ashhhleyyy.dev.ico",
     "slug": "gitea",
     "status": "down",
-    "uptime": "65.72%",
+    "uptime": "65.70%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 432,
     "timeDay": 406,
-    "timeWeek": 404,
-    "timeMonth": 403,
+    "timeWeek": 393,
+    "timeMonth": 389,
     "timeYear": 420,
     "dailyMinutesDown": {
-      "2026-12-02": 1159,
+      "2026-12-03": 633,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -452,8 +454,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -469,8 +470,8 @@
     "uptimeYear": "99.61%",
     "time": 1019,
     "timeDay": 754,
-    "timeWeek": 931,
-    "timeMonth": 922,
+    "timeWeek": 893,
+    "timeMonth": 893,
     "timeYear": 991,
     "dailyMinutesDown": {
       "2026-03-05": 843,
@@ -497,7 +498,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1159,
+      "2026-12-03": 633,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -860,8 +862,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -870,7 +871,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ha.ashhhleyyy.dev.ico",
     "slug": "home-assistant",
     "status": "down",
-    "uptime": "23.75%",
+    "uptime": "23.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -881,7 +882,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1159,
+      "2026-12-03": 633,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -1244,8 +1246,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -1261,9 +1262,9 @@
     "uptimeYear": "100.00%",
     "time": 122,
     "timeDay": 119,
-    "timeWeek": 134,
+    "timeWeek": 130,
     "timeMonth": 128,
-    "timeYear": 123,
+    "timeYear": 122,
     "dailyMinutesDown": {}
   }
 ]
