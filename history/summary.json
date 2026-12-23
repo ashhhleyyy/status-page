@@ -9,12 +9,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.28%",
-    "time": 1191,
-    "timeDay": 1916,
-    "timeWeek": 1788,
-    "timeMonth": 1530,
-    "timeYear": 1242,
+    "uptimeYear": "99.29%",
+    "time": 1193,
+    "timeDay": 1646,
+    "timeWeek": 1816,
+    "timeMonth": 1553,
+    "timeYear": 1241,
     "dailyMinutesDown": {
       "2026-03-05": 843,
       "2026-03-04": 38,
@@ -37,9 +37,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 687,
-    "timeDay": 772,
-    "timeWeek": 618,
-    "timeMonth": 662,
+    "timeDay": 676,
+    "timeWeek": 615,
+    "timeMonth": 667,
     "timeYear": 694,
     "dailyMinutesDown": {
       "2026-06-03": 291,
@@ -58,9 +58,9 @@
     "uptimeMonth": "97.76%",
     "uptimeYear": "99.47%",
     "time": 475,
-    "timeDay": 491,
-    "timeWeek": 423,
-    "timeMonth": 428,
+    "timeDay": 450,
+    "timeWeek": 405,
+    "timeMonth": 432,
     "timeYear": 486,
     "dailyMinutesDown": {
       "2026-06-03": 286,
@@ -77,18 +77,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.ashhhleyyy.dev.ico",
     "slug": "gitea",
     "status": "down",
-    "uptime": "64.91%",
+    "uptime": "64.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 414,
-    "timeDay": 453,
+    "timeDay": 363,
     "timeWeek": 369,
-    "timeMonth": 381,
+    "timeMonth": 383,
     "timeYear": 414,
     "dailyMinutesDown": {
-      "2026-12-22": 296,
+      "2026-12-23": 247,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -451,8 +452,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   },
   {
@@ -461,15 +461,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/maven.ashhhleyyy.dev.ico",
     "slug": "maven",
     "status": "up",
-    "uptime": "88.82%",
+    "uptime": "88.83%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
-    "time": 1017,
-    "timeDay": 801,
-    "timeWeek": 959,
-    "timeMonth": 932,
+    "time": 1016,
+    "timeDay": 1041,
+    "timeWeek": 969,
+    "timeMonth": 947,
     "timeYear": 990,
     "dailyMinutesDown": {
       "2026-03-05": 843,
@@ -485,7 +485,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/id.ashhhleyyy.dev.ico",
     "slug": "sso",
     "status": "down",
-    "uptime": "9.35%",
+    "uptime": "9.34%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -496,7 +496,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 296,
+      "2026-12-23": 248,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -859,8 +860,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   },
   {
@@ -869,7 +869,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ha.ashhhleyyy.dev.ico",
     "slug": "home-assistant",
     "status": "down",
-    "uptime": "23.45%",
+    "uptime": "23.44%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -880,7 +880,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 296,
+      "2026-12-23": 248,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -1243,8 +1244,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   },
   {
@@ -1259,9 +1259,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 122,
-    "timeDay": 151,
+    "timeDay": 130,
     "timeWeek": 117,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 123,
     "dailyMinutesDown": {}
   }
